@@ -1,0 +1,29 @@
+UCanSeeMe — Licencia de uso gratuito
+Copyright (c) 2026 Ayano Group. Todos los derechos reservados.
+
+1. Puedes descargar y usar UCanSeeMe gratis, también en streams y contenido
+   con fines comerciales.
+2. No puedes vender UCanSeeMe, ni redistribuir sus archivos fuera del enlace
+   oficial, ni modificarlo, descompilarlo o hacer ingeniería inversa, salvo lo
+   que la ley aplicable permita expresamente. Para compartirlo, comparte el
+   enlace oficial: https://github.com/Ayano-Group/UCanSeeMe-releases
+3. UCanSeeMe incluye componentes de terceros con sus propias licencias
+   (THIRD_PARTY_NOTICES.md y la carpeta licenses). Para esos componentes
+   rigen sus licencias.
+4. UCanSeeMe se ofrece "tal cual", sin garantías de ningún tipo. Ayano Group no
+   responde por daños derivados de su uso, en la medida que la ley lo permita.
+5. VTube Studio, Live Link Face, MeowFace e iFacialMocap son marcas de sus
+   respectivos dueños. UCanSeeMe no está afiliado a ellos.
+
+---
+
+UCanSeeMe — Free-use license
+Copyright (c) 2026 Ayano Group. All rights reserved.
+
+You may download and use UCanSeeMe for free, including in streams and
+commercial content. You may not sell it, redistribute its files outside the
+official link, modify, decompile or reverse engineer it, except where
+applicable law expressly allows. Third-party components keep their own
+licenses (THIRD_PARTY_NOTICES.md and the licenses folder). Provided "as is",
+without warranty of any kind. Product names belong to their owners; UCanSeeMe
+is not affiliated with them.
